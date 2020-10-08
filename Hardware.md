@@ -4,6 +4,8 @@ This page describes the necessary modules to get CP/M running on RC2014
 
 ![SC112 is a modular backplane section designed for RC2014](https://smallcomputercentral.files.wordpress.com/2019/02/sc112-v1.0-assembled-2.jpg)
 
+> [Description](https://smallcomputercentral.wordpress.com/sc112-modular-backplane-rc2014/)
+
 # 2. Enhanced Z80 CPU Board for RC2014
 
 ![Enhanced Z80 CPU Board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
