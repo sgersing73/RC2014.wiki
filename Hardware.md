@@ -10,6 +10,12 @@ This page describes the necessary modules to get CP/M running on RC2014
 
 > [Schematics](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-schem.jpg)
 
+> [Picture](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
+
+> [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/f167f2d12babf7d1fade220a4c18abbd.png) 
+
+> [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/d9ca35f58e5cfcb2db1af80fb892a08c.png) 
+
 2. Banked RAM/ROM board
 
 ![Banked RAM/ROM](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-banked-ram-rom.jpg)
