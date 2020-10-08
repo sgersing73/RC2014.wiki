@@ -2,7 +2,7 @@ This page describes the necessary modules to get CP/M running on RC2014
 
 1. Backplane
 
-2. Enhanced Z80 CPU Board for RC2014
+# 2. Enhanced Z80 CPU Board for RC2014
 
 ![Enhanced Z80 CPU Board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
 
@@ -18,7 +18,9 @@ This page describes the necessary modules to get CP/M running on RC2014
 
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/afca8329f38b464b51ef259759c42f9c.png) 
 
-2. Banked RAM/ROM board
+***
+
+# 3. Banked RAM/ROM board
 
 ![Banked RAM/ROM](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-banked-ram-rom.jpg)
 
@@ -27,3 +29,9 @@ This page describes the necessary modules to get CP/M running on RC2014
 > [Schematics](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-ramrom-schematic.jpg)
 
 > [Picture](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-banked-ram-rom.jpg)
+
+> PCBs
+
+> > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/dec4e7f6a633bab4f89b39a0f3c1a246.png) 
+
+> > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/afca8329f38b464b51ef259759c42f9c.png) 
