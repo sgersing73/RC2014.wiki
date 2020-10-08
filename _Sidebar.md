@@ -1,5 +1,5 @@
 RC2014
 
-* Hardware
+* [Hardware](https://github.com/sgersing73/RC2014/wiki/Hardware)
 * Software
 * Documents
