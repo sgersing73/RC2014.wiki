@@ -1,1 +1,1 @@
-Welcome to the RC2014 wiki!
+Welcome to the wiki!
