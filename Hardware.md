@@ -1,4 +1,4 @@
-This page describes the necessary modules to get CP/M running on RC2014
+This page describes the necessary modules to get CP/M running on RC2014 with modules from Dr. Scott M. Baker
 
 # 1. SC112 is a modular backplane section designed for RC2014
 
