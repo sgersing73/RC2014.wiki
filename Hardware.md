@@ -55,3 +55,43 @@ There you can buy complete kits to build your own system.
 > > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/dec4e7f6a633bab4f89b39a0f3c1a246.png) 
 
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/afca8329f38b464b51ef259759c42f9c.png) 
+
+***
+
+# 4. CTC board
+
+![CTC board](http://www.smbaker.com/wordpress/wp-content/uploads/2016/08/rc2014-ctc-board.jpg)
+
+> [Description](https://www.smbaker.com/z80-retrocomputing-9-ctc-and-dual-serial-ports-for-rc2014)
+
+> [Schematics](http://www.smbaker.com/wordpress/wp-content/uploads/2016/08/ctc_schem.jpg)
+
+> [Picture](http://www.smbaker.com/wordpress/wp-content/uploads/2016/08/rc2014-ctc-board.jpg)
+
+> PCBs
+
+> > [Board Ordering](https://oshpark.com/shared_projects/v9RKuKdo)
+
+> > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/3ffd0f99626f8b487e84844299742197.png) 
+
+> > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/b7f8c7034aba7a8b2e5e06dcd9300dd3.png) 
+
+***
+
+# 5. SIO/2 dual serial board
+
+![SIO/2 dual serial](http://www.smbaker.com/wordpress/wp-content/uploads/2016/08/rc2014-sio-rev2.jpg)
+
+> [Description](https://www.smbaker.com/z80-retrocomputing-9-ctc-and-dual-serial-ports-for-rc2014)
+
+> [Schematics](http://www.smbaker.com/wordpress/wp-content/uploads/2016/08/sio_schematic.jpg)
+
+> [Picture](http://www.smbaker.com/wordpress/wp-content/uploads/2016/08/rc2014-sio-rev2.jpg)
+
+> PCBs
+
+> > [Board Ordering](https://oshpark.com/shared_projects/zQNKKJW9)
+
+> > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/6daa27477c1bc52e6671842760ddae9b.png) 
+
+> > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/580e887c11d543310d0b33c13c94df1d.png) 
