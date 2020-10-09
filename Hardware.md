@@ -18,6 +18,8 @@ There you can buy complete kits to build your own system.
 
 > [Schematics](https://smallcomputercentral.files.wordpress.com/2018/08/sc112-v1-0-1-backplane-schematic.pdf)
 
+***
+
 # 2. Enhanced Z80 CPU Board for RC2014
 
 ![Enhanced Z80 CPU Board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
