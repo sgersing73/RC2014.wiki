@@ -97,3 +97,26 @@ There you can buy complete kits to build your own system.
 > > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/6daa27477c1bc52e6671842760ddae9b.png) 
 
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/580e887c11d543310d0b33c13c94df1d.png) 
+
+***
+
+
+
+# 6. CompactFlash board
+
+![CompactFlash](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-cf-card.jpg)
+
+> [Description](http://www.smbaker.com/z80-retrocomputing-10-rc2014-compactflash-board)
+
+> [Schematics](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-cf-2.jpg)
+
+> [Picture](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-cf-card.jpg)
+
+> PCBs
+
+> > [Board Ordering](https://oshpark.com/shared_projects/UFH65o4m)
+
+> > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/48fd51cebdfda65cf78a3de7c69af810.png) 
+
+> > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/46887c677499edf84eb87d050d857deb.png) 
+
