@@ -1,1 +1,3 @@
 [Understanding the RC2014 512k ROM 512k RAM Board](https://bread80.com/2020/06/27/understanding-the-rc2014-512k-rom-512k-ram-board/)
+
+[personal field report by Erik Bartmann (german)](https://www.erik-bartmann.de/?Projekte___RC2014)
