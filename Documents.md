@@ -7,3 +7,5 @@
 # Datasheets
 
 [Zilog Z80 CPU](https://www.alldatasheet.com/datasheet-pdf/pdf/80481/ZILOG/Z80.html)
+
+[Zilog SIO](https://www.alldatasheet.com/datasheet-pdf/pdf/78388/ZILOG/Z0844204PSC.html)
