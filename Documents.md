@@ -2,6 +2,8 @@
 
 [personal field report by Erik Bartmann (german)](https://www.erik-bartmann.de/?Projekte___RC2014)
 
+[Link collection by jblang](https://gist.github.com/jblang/024dcdfe1012d437ce7a550a5bee4a54)
+
 ***
 
 # Datasheets
