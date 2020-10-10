@@ -1,5 +1,5 @@
 # RC2014 Emulator
 
-## This is an emulator for the RC2014 Z80 system.
+## These are emulators for the RC2014 Z80 system.
 
-> [RC2014 Emulator](https://github.com/EtchedPixels/RC2014)
+> [RC2014 Emulator by EtchedPixels](https://github.com/EtchedPixels/RC2014)
