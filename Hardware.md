@@ -38,6 +38,327 @@ There you can buy complete kits to build your own system.
 
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/afca8329f38b464b51ef259759c42f9c.png) 
 
+<table class="table table-bordered table-hover table-condensed">
+
+<thead><tr><th title="Field #1">ID</th>
+
+<th title="Field #2">Bezeichner</th>
+
+<th title="Field #3">Gehäuse</th>
+
+<th title="Field #4">Stückzahl</th>
+
+<th title="Field #5">Bezeichnung</th>
+
+<th title="Field #6">Anbieter und Referenz</th>
+
+<th title="Field #7">FIELD7</th>
+
+<th title="Field #8">FIELD8</th>
+
+</tr></thead>
+
+<tbody><tr>
+
+<td align="right">1</td>
+
+<td>IC1</td>
+
+<td>DIL40</td>
+
+<td align="right">1</td>
+
+<td>Z84C3006PEG</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">2</td>
+
+<td>SV1</td>
+
+<td>MA06-2</td>
+
+<td align="right">1</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">3</td>
+
+<td>U$1</td>
+
+<td>SIP40</td>
+
+<td align="right">1</td>
+
+<td>RC2014</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">4</td>
+
+<td>R1</td>
+
+<td>0204_7</td>
+
+<td align="right">1</td>
+
+<td>2.2K</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">5</td>
+
+<td>QG1</td>
+
+<td>DIL08S</td>
+
+<td align="right">1</td>
+
+<td>7.3728MHZ</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">6</td>
+
+<td>C1,C2</td>
+
+<td>C025-025X050</td>
+
+<td align="right">2</td>
+
+<td>100nF</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">7</td>
+
+<td>U$4</td>
+
+<td>SOT143</td>
+
+<td align="right">1</td>
+
+<td>MAX811</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">8</td>
+
+<td>SJ1</td>
+
+<td>SJ</td>
+
+<td align="right">1</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">9</td>
+
+<td>U$5</td>
+
+<td>BUTTON_RA</td>
+
+<td align="right">1</td>
+
+<td>BUTTON_RA</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">10</td>
+
+<td>SV2</td>
+
+<td>MA03-1</td>
+
+<td align="right">1</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">11</td>
+
+<td>RN1</td>
+
+<td>SIL6</td>
+
+<td align="right">1</td>
+
+<td>10K</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">12</td>
+
+<td>JP1</td>
+
+<td>JP1</td>
+
+<td align="right">1</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">13</td>
+
+<td>IC2</td>
+
+<td>DIL14</td>
+
+<td align="right">1</td>
+
+<td>74HCT04N</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">14</td>
+
+<td>LED1,LED2,LED3,LED4,LED5,LED6</td>
+
+<td>LED3MM</td>
+
+<td align="right">6</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+<tr>
+
+<td align="right">15</td>
+
+<td>RN2</td>
+
+<td>SIL7</td>
+
+<td align="right">1</td>
+
+<td>470</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+</tr>
+
+</tbody></table>
 ***
 
 # 3. Banked RAM/ROM board
