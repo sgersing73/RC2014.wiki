@@ -1,7 +1,7 @@
 # RC2014
 
 * [Hardware](https://github.com/sgersing73/RC2014/wiki/Hardware)
-  > [Hardware](https://github.com/sgersing73/RC2014/wiki/Hardware)
+  > [Enhanced Z80 CPU Boarb](https://github.com/sgersing73/RC2014/wiki/Enhanced-Z80-CPU-Board-for-RC2014)
 
 * [Software](https://github.com/sgersing73/RC2014/wiki/Software)
 * [Documents](https://github.com/sgersing73/RC2014/wiki/Documents)
