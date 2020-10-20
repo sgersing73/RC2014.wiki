@@ -10,36 +10,6 @@ There you can buy complete kits to build your own system.
 
 ***
 
-# 1. SC112 is a modular backplane section designed for RC2014
-
-![SC112 is a modular backplane section designed for RC2014](https://smallcomputercentral.files.wordpress.com/2019/02/sc112-v1.0-assembled-2.jpg)
-
-> [Description](https://smallcomputercentral.wordpress.com/sc112-modular-backplane-rc2014/)
-
-> [Schematics](https://smallcomputercentral.files.wordpress.com/2018/08/sc112-v1-0-1-backplane-schematic.pdf)
-
-***
-
-# 2. Enhanced Z80 CPU Board for RC2014
-
-![Enhanced Z80 CPU Board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
-
-> [Description](https://www.smbaker.com/z80-retrocomputing-17-enhanced-z80-cpu-board-for-rc2014)
-
-> [Schematics](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-schem.jpg)
-
-> [Picture](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
-
-> PCBs
-
-> > [Board Ordering](https://oshpark.com/shared_projects/v2krCBXC)
-
-> > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/dec4e7f6a633bab4f89b39a0f3c1a246.png) 
-
-> > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/afca8329f38b464b51ef259759c42f9c.png) 
-
-***
-
 # 3. Banked RAM/ROM board
 
 ![Banked RAM/ROM](http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-banked-ram-rom.jpg)
