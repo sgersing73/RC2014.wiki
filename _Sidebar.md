@@ -16,8 +16,7 @@
 
 * [Software](https://github.com/sgersing73/RC2014/wiki/Software)
 * [Documents](https://github.com/sgersing73/RC2014/wiki/Documents)
-* [Youtube](https://github.com/sgersing73/RC2014/wiki/Youtube)
-
-
 * [Emulators](https://github.com/sgersing73/RC2014/wiki/Emulators)
 * [Operating Systems](https://github.com/sgersing73/RC2014/wiki/OS-Systems)
+* [Youtube](https://github.com/sgersing73/RC2014/wiki/Youtube)
+
