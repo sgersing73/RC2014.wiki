@@ -8,13 +8,21 @@
 
 # CP/M Documentation
 
-[CP/M 2.2 Alteration Guide](https://archive.org/download/bitsavers_digitalResationGuide1979_3864305/CPM_2.2_Alteration_Guide_1979.pdf)
+[CP/M 2.2 Alteration Guide](http://www.classiccmp.org/cini/pdf/Microsoft/cpm22-m.pdf)
 
 ***
 
 # Programming
 
-[Microsoft BASIC-80 5.0 Reference](https://ia803209.us.archive.org/11/items/bitsavers_microsoftc.0Reference1979_5972376/Microsoft_BASIC-80_5.0_Reference_1979.pdf)
+> [Microsoft BASIC-80 5.0 Reference](http://www.classiccmp.org/cini/pdf/Microsoft/mbasic.pdf)
+
+> [Microsoft MACRO-80 Assembler](http://www.classiccmp.org/cini/pdf/Microsoft/macro-80.pdf)
+
+> [Microsoft LINK-80 Loader](http://www.classiccmp.org/cini/pdf/Microsoft/link-80.pdf)
+
+> [Microsoft LIB-80 Library Manager](http://www.classiccmp.org/cini/pdf/Microsoft/lib-80.pdf)
+
+> [Microsoft CREF-80 Cross Reference Facility](http://www.classiccmp.org/cini/pdf/Microsoft/cref-80.pdf)
 
 ***
 
