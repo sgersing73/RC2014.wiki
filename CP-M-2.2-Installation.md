@@ -12,7 +12,7 @@
 
 > paste [form64.hex](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/form64.hex) into monitor
 
-> type “G8100”
+> type “**G8100”**
 
 > (note: assumes smbaker’s changes that relocate from64 from 4100h to 8100h)
 
@@ -26,7 +26,7 @@
 
 > paste [putsys.hex](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/putsys.hex)
 
-> type “G8100”
+> type “**G8100**”
 
 > (note: assumes smbaker’s changes that relocate putsys from 4100h to 8100h)
 
@@ -34,9 +34,9 @@
 
 > Boot into monitor
 
-> Press “X” (boot to CPM)
+> Press “**X**” (boot to CPM)
 
-> Press “Y” (confirm boot)
+> Press “**Y**” (confirm boot)
 
 > You’re now staring at the A> prompt
 
@@ -48,11 +48,11 @@
 
 > (note: assumes smbaker’s change that relocates download.hex from 4100h to 8100h)
 
-> Type “GFFE8”. This will cause the monitor ROM to bank switch, and automatically copy down8100.hex from 8100h to 100h
+> Type “**GFFE8**”. This will cause the monitor ROM to bank switch, and automatically copy down8100.hex from 8100h to 100h
 
 > You should be starting at the A> prompt again
 
-> Type “SAVE 2 DOWNLOAD.COM”
+> Type “**SAVE 2 DOWNLOAD.COM**”
 
 > This will cause the program that is currently located at 100h to be saved to disk under the name “DOWNLOAD.COM”
 
@@ -66,7 +66,7 @@
 
 > > > Once XMODEM is installed, it’s a simple matter to upload additional software like this
 
-> > > type this: “xmodem filename.ext /r /x0”
+> > > type this: “**xmodem filename.ext /r /x0**”
 > > > initiate an xmodem upload in your terminal
 
 > > > The /R instructs xmodem to operate in receive mode. The /X0 tells it to transfer using the CP/M console.
