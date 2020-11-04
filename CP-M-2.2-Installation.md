@@ -20,11 +20,11 @@
 
 > Boot to monitor
 
-> paste cpm22.hex
+> paste [cpm22.hex](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/cpm22.hex)
 
-> paste cbios64.hex
+> paste [cbios64.hex](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/cbios64.hex)
 
-> paste putsys.hex
+> paste [putsys.hex](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/putsys.hex)
 
 > type “G8100”
 
@@ -44,7 +44,7 @@
 
 > Press RC2014 reboot button while CPM is running. This will boot to the monitor.
 
-> Paste down8100.hex
+> Paste [down8100.hex](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/down8100.hex)
 
 > (note: assumes smbaker’s change that relocates download.hex from 4100h to 8100h)
 
@@ -55,3 +55,9 @@
 > Type “SAVE 2 DOWNLOAD.COM”
 
 > This will cause the program that is currently located at 100h to be saved to disk under the name “DOWNLOAD.COM”
+
+6. Install XModem.com and Depkg.com
+
+> To complete the initialisation of CF drive, there are 2 more programs which are very useful, xmodem and dekpg. Open the hex files modem.hex and depkg.hex in text editor and cut the hex code and paste it into the terminal window when in CP/M. The files will be transferred and save on the drive as XMODEM.COM and DEPKG.COM.
+
+> Paste [DEPKG.COM and XMODEM.COM]( https://www.z80.no/resources/10-CF/Depkg-and-XModem.hex)
