@@ -1,1 +1,1 @@
-# Minimal CP/M 2.2 System installation by Scott
+# Minimal CP/M 2.2 System installation
