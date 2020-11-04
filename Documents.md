@@ -12,6 +12,12 @@
 
 ***
 
+# Programming
+
+[Microsoft BASIC-80 5.0 Reference](https://ia803209.us.archive.org/11/items/bitsavers_microsoftc.0Reference1979_5972376/Microsoft_BASIC-80_5.0_Reference_1979.pdf)
+
+***
+
 # Datasheets
 
 [Zilog Z80 CPU](https://www.alldatasheet.com/datasheet-pdf/pdf/80481/ZILOG/Z80.html)
