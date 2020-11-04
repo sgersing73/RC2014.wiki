@@ -16,42 +16,42 @@
 
 > (note: assumes smbaker’s changes that relocate from64 from 4100h to 8100h)
 
-Install CP/M
+3. Install CP/M
 
-Boot to monitor
+> Boot to monitor
 
-paste cpm22.hex
+> paste cpm22.hex
 
-paste cbios64.hex
+> paste cbios64.hex
 
-paste putsys.hex
+> paste putsys.hex
 
-type “G8100”
+> type “G8100”
 
-(note: assumes smbaker’s changes that relocate putsys from 4100h to 8100h)
+> (note: assumes smbaker’s changes that relocate putsys from 4100h to 8100h)
 
-Boot into CP/M the very first time
+4. Boot into CP/M the very first time
 
-Boot into monitor
+> Boot into monitor
 
-Press “X” (boot to CPM)
+> Press “X” (boot to CPM)
 
-Press “Y” (confirm boot)
+> Press “Y” (confirm boot)
 
-You’re now staring at the A> prompt
+> You’re now staring at the A> prompt
 
-Install Download.com
+5. Install Download.com
 
-Press RC2014 reboot button while CPM is running. This will boot to the monitor.
+> Press RC2014 reboot button while CPM is running. This will boot to the monitor.
 
-Paste down8100.hex
+> Paste down8100.hex
 
-(note: assumes smbaker’s change that relocates download.hex from 4100h to 8100h)
+> (note: assumes smbaker’s change that relocates download.hex from 4100h to 8100h)
 
-Type “GFFE8”. This will cause the monitor ROM to bank switch, and automatically copy down8100.hex from 8100h to 100h
+> Type “GFFE8”. This will cause the monitor ROM to bank switch, and automatically copy down8100.hex from 8100h to 100h
 
-You should be starting at the A> prompt again
+> You should be starting at the A> prompt again
 
-Type “SAVE 2 DOWNLOAD.COM”
+> Type “SAVE 2 DOWNLOAD.COM”
 
-This will cause the program that is currently located at 100h to be saved to disk under the name “DOWNLOAD.COM”
+> This will cause the program that is currently located at 100h to be saved to disk under the name “DOWNLOAD.COM”
