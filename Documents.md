@@ -6,6 +6,12 @@
 
 ***
 
+# CP/M Documentation
+
+[CP/M 2.2 Alteration Guide](https://archive.org/download/bitsavers_digitalResationGuide1979_3864305/CPM_2.2_Alteration_Guide_1979.pdf)
+
+***
+
 # Datasheets
 
 [Zilog Z80 CPU](https://www.alldatasheet.com/datasheet-pdf/pdf/80481/ZILOG/Z80.html)
