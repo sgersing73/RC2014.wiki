@@ -10,7 +10,7 @@
 
 > Boot to monitor
 
-> paste form64.hex into monitor
+> paste [form64.hex](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/form64.hex) into monitor
 
 > type “G8100”
 
