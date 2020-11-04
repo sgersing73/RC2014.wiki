@@ -61,3 +61,14 @@
 > To complete the initialisation, there are 2 more programs which are very useful, xmodem and dekpg. Open the hex files modem.hex and depkg.hex in text editor and cut the hex code and paste it into the terminal window when in CP/M. The files will be transferred and save on the drive as XMODEM.COM and DEPKG.COM.
 
 > Paste [DEPKG.COM and XMODEM.COM]( https://www.z80.no/resources/10-CF/Depkg-and-XModem.hex)
+
+> ## Usage of XModem.com
+
+> > Once XMODEM is installed, it’s a simple matter to upload additional software like this
+
+> > type this: “xmodem filename.ext /r /x0”
+> > initiate an xmodem upload in your terminal
+
+> > The /R instructs xmodem to operate in receive mode. The /X0 tells it to transfer using the CP/M console.
+
+> ## Usage of Depkg.com
