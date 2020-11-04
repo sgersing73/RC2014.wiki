@@ -58,6 +58,6 @@
 
 6. Install XModem.com and Depkg.com
 
-> To complete the initialisation of CF drive, there are 2 more programs which are very useful, xmodem and dekpg. Open the hex files modem.hex and depkg.hex in text editor and cut the hex code and paste it into the terminal window when in CP/M. The files will be transferred and save on the drive as XMODEM.COM and DEPKG.COM.
+> To complete the initialisation, there are 2 more programs which are very useful, xmodem and dekpg. Open the hex files modem.hex and depkg.hex in text editor and cut the hex code and paste it into the terminal window when in CP/M. The files will be transferred and save on the drive as XMODEM.COM and DEPKG.COM.
 
 > Paste [DEPKG.COM and XMODEM.COM]( https://www.z80.no/resources/10-CF/Depkg-and-XModem.hex)
