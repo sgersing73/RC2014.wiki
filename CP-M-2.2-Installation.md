@@ -1,1 +1,57 @@
-# Minimal CP/M 2.2 System installation
+# Minimal CP/M 2.2 System installation on RC2014 by Dr. Scott M. Baker
+
+1. Hardware Configuration for RC2014
+
+> SIO/2, CompactFlash, and Banked RAM/ROM board installed
+
+> Monitor ROM installed
+
+2. Format the Flash Card
+
+> Boot to monitor
+
+> paste form64.hex into monitor
+
+> type “G8100”
+
+> (note: assumes smbaker’s changes that relocate from64 from 4100h to 8100h)
+
+Install CP/M
+
+Boot to monitor
+
+paste cpm22.hex
+
+paste cbios64.hex
+
+paste putsys.hex
+
+type “G8100”
+
+(note: assumes smbaker’s changes that relocate putsys from 4100h to 8100h)
+
+Boot into CP/M the very first time
+
+Boot into monitor
+
+Press “X” (boot to CPM)
+
+Press “Y” (confirm boot)
+
+You’re now staring at the A> prompt
+
+Install Download.com
+
+Press RC2014 reboot button while CPM is running. This will boot to the monitor.
+
+Paste down8100.hex
+
+(note: assumes smbaker’s change that relocates download.hex from 4100h to 8100h)
+
+Type “GFFE8”. This will cause the monitor ROM to bank switch, and automatically copy down8100.hex from 8100h to 100h
+
+You should be starting at the A> prompt again
+
+Type “SAVE 2 DOWNLOAD.COM”
+
+This will cause the program that is currently located at 100h to be saved to disk under the name “DOWNLOAD.COM”
