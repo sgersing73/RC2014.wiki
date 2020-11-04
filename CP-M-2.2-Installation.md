@@ -62,13 +62,13 @@
 
 > Paste [DEPKG.COM and XMODEM.COM]( https://www.z80.no/resources/10-CF/Depkg-and-XModem.hex)
 
-> ###  Usage of XModem.com
+> > ###  Usage of XModem.com
 
-> > Once XMODEM is installed, it’s a simple matter to upload additional software like this
+> > > Once XMODEM is installed, it’s a simple matter to upload additional software like this
 
-> > type this: “xmodem filename.ext /r /x0”
-> > initiate an xmodem upload in your terminal
+> > > type this: “xmodem filename.ext /r /x0”
+> > > initiate an xmodem upload in your terminal
 
-> > The /R instructs xmodem to operate in receive mode. The /X0 tells it to transfer using the CP/M console.
+> > > The /R instructs xmodem to operate in receive mode. The /X0 tells it to transfer using the CP/M console.
 
-> ### Usage of Depkg.com
+> > ### Usage of Depkg.com
