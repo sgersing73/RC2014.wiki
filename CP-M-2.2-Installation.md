@@ -1,5 +1,7 @@
 # Minimal CP/M 2.2 System installation on RC2014 by Dr. Scott M. Baker
 
+[CP/M on Wikipedia](https://de.wikipedia.org/wiki/CP/M)
+
 1. Hardware Configuration for RC2014
 
 > SIO/2, CompactFlash, and Banked RAM/ROM board installed
