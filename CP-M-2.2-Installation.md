@@ -4,7 +4,7 @@
 
 > SIO/2, CompactFlash, and Banked RAM/ROM board installed
 
-> Monitor ROM installed
+> [Monitor ROM](https://github.com/sbelectronics/rc2014/blob/master/hexfiles/brom_sio.hex) installed
 
 2. Format the Flash Card
 
