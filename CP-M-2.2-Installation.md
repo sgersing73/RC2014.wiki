@@ -74,3 +74,16 @@
 > > > The /R instructs xmodem to operate in receive mode. The /X0 tells it to transfer using the CP/M console.
 
 > > ### Usage of Depkg.com
+
+> > > depkg.com - Extract files from a Package created using [pkgmaker.py](https://github.com/sgersing73/RC2014/blob/main/Files/Software/Tools/pkgmaker/pkgmaker.py)
+> > > Why is this useful?
+
+> > > Although we can use xmodem to transfer a single file to your CPM machine, it is a time-consuming task to transfer software collections with large numbers of files.
+
+> > > Step 1: Using the "pkgmaker" script, we can combine many files into a single file called a package. 
+
+> > > Step 2: We use xmodem to transfer the package into CPM.
+
+> > > Step 3: We use depkg.com to extract the original files.
+
+> > > > Example:  A:depkg infocom.pkg
