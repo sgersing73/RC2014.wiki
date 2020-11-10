@@ -68,10 +68,10 @@
 
 > > > Once XMODEM is installed, it’s a simple matter to upload additional software like this
 
-> > > type this: “**xmodem filename.ext /r /x0**”
+> > > type this: “**xmodem filename.ext /R /X0**”
 > > > initiate an xmodem upload in your terminal
 
-> > > The /R instructs xmodem to operate in receive mode. The /X0 tells it to transfer using the CP/M console.
+> > > The **/R** instructs xmodem to operate in receive mode. The **/X0** tells it to transfer using the CP/M console.
 
 > > ### Usage of Depkg.com
 
