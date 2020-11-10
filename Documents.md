@@ -12,7 +12,7 @@
 
 ***
 
-# Programming
+# Development
 
 > [Microsoft BASIC-80 5.0 Reference](http://www.classiccmp.org/cini/pdf/Microsoft/mbasic.pdf)
 
@@ -23,6 +23,10 @@
 > [Microsoft LIB-80 Library Manager](http://www.classiccmp.org/cini/pdf/Microsoft/lib-80.pdf)
 
 > [Microsoft CREF-80 Cross Reference Facility](http://www.classiccmp.org/cini/pdf/Microsoft/cref-80.pdf)
+
+> [TURBO Pascal V3](http://www.bitsavers.org/pdf/borland/turbo_pascal/TURBO_Pascal_Reference_Manual_CPM_Version_3_Dec88.pdf)
+
+> [Aztec C CPM 1.06](http://www.bitsavers.org/pdf/manx/Aztec_C_CPM_1.06_User_Manual_Mar84.pdf)
 
 ***
 
