@@ -32,13 +32,13 @@
 
 # Datasheets
 
-[Zilog Z80 CPU](https://www.alldatasheet.com/datasheet-pdf/pdf/80481/ZILOG/Z80.html)
+> [Zilog Z80 CPU](https://www.alldatasheet.com/datasheet-pdf/pdf/80481/ZILOG/Z80.html)
 
-[Zilog SIO Serial Input/Output](https://www.alldatasheet.com/datasheet-pdf/pdf/78388/ZILOG/Z0844204PSC.html)
+> [Zilog SIO Serial Input/Output](https://www.alldatasheet.com/datasheet-pdf/pdf/78388/ZILOG/Z0844204PSC.html)
 
-[Zilog CTC Counter/Timer](https://www.alldatasheet.com/datasheet-pdf/pdf/83295/ZILOG/Z0843006.html)
+> [Zilog CTC Counter/Timer](https://www.alldatasheet.com/datasheet-pdf/pdf/83295/ZILOG/Z0843006.html)
 
-[Zilog PIO Parallel Input/Output](https://www.alldatasheet.com/datasheet-pdf/pdf/78380/ZILOG/Z842006PEC.html)
+> [Zilog PIO Parallel Input/Output](https://www.alldatasheet.com/datasheet-pdf/pdf/78380/ZILOG/Z842006PEC.html)
 
 ***
 
