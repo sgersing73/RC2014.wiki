@@ -8,7 +8,9 @@
 
 # CP/M Documentation
 
-[CP/M 2.2 Alteration Guide](http://www.classiccmp.org/cini/pdf/Microsoft/cpm22-m.pdf)
+> [CP/M 2.2 Alteration Guide](http://www.classiccmp.org/cini/pdf/Microsoft/cpm22-m.pdf)
+
+> [Digital Research  CP/M  Operating System  Manual (Online)](http://www.cpm.z80.de/manuals/archive/cpm22htm/index.htm)
 
 ***
 
