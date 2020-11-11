@@ -1,5 +1,3 @@
-# Tutorial from Dr. Scott M. Baker
-
 [Intro to Z80 Retrocomputing](https://youtu.be/5lsjD1cuq5Y)
 
 [Z80 Retrocomputing 2: Real-Time Clock for the RC2014](https://youtu.be/vWtZO6raUnU)
