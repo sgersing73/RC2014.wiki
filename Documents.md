@@ -42,6 +42,8 @@
 
 > [Zilog PIO Parallel Input/Output](https://www.alldatasheet.com/datasheet-pdf/pdf/78380/ZILOG/Z842006PEC.html)
 
+> [BQ4847 - RTC Module with CPU Supervisor](https://www.alldatasheet.com/datasheet-pdf/pdf/26826/TI/BQ4845.html)
+
 ***
 
 # Useful Projects
