@@ -1,4 +1,4 @@
-# Video on Youtube from Dr. Scott M. Baker
+# Tutorial from Dr. Scott M. Baker
 
 [Intro to Z80 Retrocomputing](https://youtu.be/5lsjD1cuq5Y)
 
