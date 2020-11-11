@@ -34,4 +34,4 @@
 
 [Z80 Retrocomputing 17: Enhanced Z80 CPU Board for RC2014](https://www.youtube.com/watch?v=xSC7pNynINw)
 
-[Z80 Retrocomputing 18 – Z180 CPU Board for RC2014](https://www.smbaker.com/z80-retrocomputing-18-z180-cpu-board-for-rc2014)
+[Z80 Retrocomputing 18: Z180 CPU Board for RC2014](https://www.smbaker.com/z80-retrocomputing-18-z180-cpu-board-for-rc2014)
