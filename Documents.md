@@ -51,3 +51,5 @@
 # Useful Projects
 
 [OpenFlops](https://github.com/SukkoPera/OpenFlops)
+
+[Design and Implementation of a Z80 Computer Front Pane](https://incoherency.co.uk/blog/stories/rc2014-frontpanel.html)
