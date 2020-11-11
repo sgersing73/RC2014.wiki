@@ -26,7 +26,7 @@
 
 [Z80 Retrocomputing 13: RC2014 VFD Display Board](https://www.smbaker.com/z80-retrocomputing-13-rc2014-vfd-display-board)
 
-[Z80 Retrocomputing 14: RC2014 Floppy Controller Boards](https://www.smbaker.com/z80-retrocomputing-part-14-rc2014-floppy-controller-boards)
+[Z80 Retrocomputing 14: RC2014 Floppy Controller Boards](https://www.smbaker.com/z80-retrocomputing-part-14-rc2014-floppy-controller-boards) [(play video)](https://youtu.be/01FP3vsBzvI) [(schematics)](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-z180.jpg)
 
 [Z80 Retrocomputing 15: CP/M on RC2014 Revisted, Using RomWBW](https://www.smbaker.com/z80-retrocomputing-50-cpm-on-rc2014-revisting-using-romwbw)
 
