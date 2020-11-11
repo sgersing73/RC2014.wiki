@@ -25,5 +25,5 @@
 * [Documents](https://github.com/sgersing73/RC2014/wiki/Documents)
 * [Emulators](https://github.com/sgersing73/RC2014/wiki/Emulators)
 * [Operating Systems](https://github.com/sgersing73/RC2014/wiki/OS-Systems)
-* [RC2014 Tutorial](https://github.com/sgersing73/RC2014/wiki/Tutorial-from-Dr.-Scott-M.-Baker)
+* [Tutorial from Dr. Scott M. Baker](https://github.com/sgersing73/RC2014/wiki/Tutorial-from-Dr.-Scott-M.-Baker)
 
