@@ -53,3 +53,5 @@
 [OpenFlops](https://github.com/SukkoPera/OpenFlops)
 
 [Design and Implementation of a Z80 Computer Front Pane](https://incoherency.co.uk/blog/stories/rc2014-frontpanel.html)
+
+[PICTIL - Remake of the TIL311 hex LED display with recent technology](https://hackaday.io/project/8270-pictil)
