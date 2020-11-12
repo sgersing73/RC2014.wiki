@@ -7,3 +7,5 @@
 [RomWBW is a ROM-based implementation of CP/M-80 2.2](https://github.com/sccousins/RomWBW)
 
 [smbaker's RC2014 stuff](https://github.com/sbelectronics/rc2014)
+
+[CPNET-Z80 is a port/implementation of DRI CP/NET](https://github.com/durgadas311/cpnet-z80)
