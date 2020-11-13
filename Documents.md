@@ -32,6 +32,8 @@
 
 > [Aztec C CPM 1.06](http://www.bitsavers.org/pdf/manx/Aztec_C_CPM_1.06_User_Manual_Mar84.pdf)
 
+> [The Programmer's CP/M Handbook](https://archive.org/download/TheCpmProgrammersHandbook/ProgrammersCpmHandbookByAndyJohnson-laird.pdf)
+
 ***
 
 # Datasheets
