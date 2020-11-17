@@ -15,3 +15,5 @@
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/afca8329f38b464b51ef259759c42f9c.png) 
 
 > [Bill of materials](https://github.com/sgersing73/RC2014/blob/main/Files/Hardware/RC2014%20-%20Enhanced%20CPU%20Board/kicad/eaa651fdd346d6544176813de3c28a36.csv)
+
+> [Download Files](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/sgersing73/RC2014/tree/main/Files/Hardware/RC2014%20-%20Enhanced%20CPU%20Board)
