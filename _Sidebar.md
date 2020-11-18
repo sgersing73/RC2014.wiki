@@ -22,6 +22,12 @@
 
   > [Z88DK - Small C derived cross compiler](https://github.com/sgersing73/RC2014/wiki/Z88DK---Small-C-derived-cross-compiler)
 
+* Networking
+
+  > [SPI WIZNET for RC2014](https://github.com/markt4311/MT011)
+
+  > [CPNET-Z80 is a port/implementation of DRI CP/NET](https://github.com/durgadas311/cpnet-z80)
+
 * [Documents](https://github.com/sgersing73/RC2014/wiki/Documents)
 * [Emulators](https://github.com/sgersing73/RC2014/wiki/Emulators)
 * [Operating Systems](https://github.com/sgersing73/RC2014/wiki/OS-Systems)
