@@ -9,3 +9,5 @@
 [smbaker's RC2014 stuff](https://github.com/sbelectronics/rc2014)
 
 [CPNET-Z80 is a port/implementation of DRI CP/NET](https://github.com/durgadas311/cpnet-z80)
+
+[SjASM Z80 Assembler v0.39f](SjASM Z80 Assembler v0.39f)
