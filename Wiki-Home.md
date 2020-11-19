@@ -8,4 +8,5 @@
 
 * Wayne Warthen
 
+* Ed Brindley
 ...
