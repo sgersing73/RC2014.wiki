@@ -1,1 +1,1 @@
-If you have any questions feel free to contact me.
+Please let me know if this works and if you have any suggestions or comments.
