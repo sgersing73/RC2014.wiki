@@ -1,6 +1,6 @@
 # RC2014
 
-* [Hardware](https://github.com/sgersing73/RC2014/wiki/Hardware)
+* [Hardware - Base-System](https://github.com/sgersing73/RC2014/wiki/Hardware)
 
   > [1. Modular Backplane](https://github.com/sgersing73/RC2014/wiki/SC112-is-a-modular-backplane-section-designed-for-RC2014)
 
@@ -13,6 +13,10 @@
   > [5. SIO/2 Boarb](https://github.com/sgersing73/RC2014/wiki/SIO-2-dual-serial-board)
 
   > [6. CF-Card Board](https://github.com/sgersing73/RC2014/wiki/Compact-Flash-Board)
+
+* Hardware - Extensions
+
+  > [7. YM2149F/AY-3-8190 Sound card](https://github.com/electrified/rc2014-ym2149)
 
 * [Software](https://github.com/sgersing73/RC2014/wiki/Software)
 
