@@ -1,6 +1,6 @@
 [Intro to Z80 Retrocomputing](https://youtu.be/5lsjD1cuq5Y)
 
-[Z80 Retrocomputing 2: Real-Time Clock for the RC2014](https://youtu.be/vWtZO6raUnU)
+[Z80 Retrocomputing 2: Real-Time Clock for the RC2014](https://www.smbaker.com/z80-retrocomputing-real-time-clock-for-the-rc2014) **[(video)](https://youtu.be/vWtZO6raUnU)** **[(schematics)](http://www.smbaker.com/wordpress/wp-content/uploads/2016/07/rc2014_rtc_bq4845_schematic2.jpg)**
 
 [Z80 Retrocomputing 3: Bus Monitor Board](https://youtu.be/0_bV4X6iI3A)
 
