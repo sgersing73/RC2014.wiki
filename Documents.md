@@ -14,6 +14,8 @@
 
 > [Digital Research  CP/M  Operating System  Manual (Online)](http://www.cpm.z80.de/manuals/archive/cpm22htm/index.htm)
 
+> [ED.COM on CPM](https://github.com/lawrencewoodman/techtinkering.com/blob/master/content/articles/2020-11-23-i-love-ed-on-cpm.md)
+
 ***
 
 # Development
