@@ -16,7 +16,7 @@
 
   > [RTC Board](https://www.smbaker.com/z80-retrocomputing-real-time-clock-for-the-rc2014)
 
-  > [512Kb Flash/Ram Board]()
+  > [512Kb Flash/Ram Board](https://github.com/sgersing73/RC2014/wiki/512Kb-Flash-Ram-Board)
 
 * Hardware - Extensions
 
