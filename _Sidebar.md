@@ -16,6 +16,8 @@
 
   > [RTC Board](https://www.smbaker.com/z80-retrocomputing-real-time-clock-for-the-rc2014)
 
+  > [512Kb Flash/Ram Board]()
+
 * Hardware - Extensions
 
   > [YM2149F/AY-3-8190 Sound card](https://github.com/electrified/rc2014-ym2149)
