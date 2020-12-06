@@ -4,13 +4,13 @@
 
   > [Modular Backplane](https://github.com/sgersing73/RC2014/wiki/SC112-is-a-modular-backplane-section-designed-for-RC2014)
 
-  > [Enhanced Z80 CPU Boarb](https://github.com/sgersing73/RC2014/wiki/Enhanced-Z80-CPU-Board-for-RC2014)
+  > [Enhanced Z80 CPU Board](https://github.com/sgersing73/RC2014/wiki/Enhanced-Z80-CPU-Board-for-RC2014)
 
-  > [Banked RAM/ROM Boarb](https://github.com/sgersing73/RC2014/wiki/Banked-RAM-ROM-board)
+  > [Banked RAM/ROM Board](https://github.com/sgersing73/RC2014/wiki/Banked-RAM-ROM-board)
 
-  > [CTC Boarb](https://github.com/sgersing73/RC2014/wiki/CTC-board)
+  > [CTC Board](https://github.com/sgersing73/RC2014/wiki/CTC-board)
 
-  > [SIO/2 Boarb](https://github.com/sgersing73/RC2014/wiki/SIO-2-dual-serial-board)
+  > [SIO/2 Board](https://github.com/sgersing73/RC2014/wiki/SIO-2-dual-serial-board)
 
   > [CF-Card Board](https://github.com/sgersing73/RC2014/wiki/Compact-Flash-Board)
 
