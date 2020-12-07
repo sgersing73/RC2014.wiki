@@ -16,4 +16,4 @@
 
 > [Bill of materials](https://github.com/sgersing73/RC2014/blob/main/Files/Hardware/RC2014%20-%20Enhanced%20CPU%20Board/kicad/eaa651fdd346d6544176813de3c28a36.csv)
 
-> [Download Files](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/sgersing73/RC2014/tree/main/Files/Hardware/RC2014%20-%20Enhanced%20CPU%20Board)
+> [Download Gerber Files](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/sgersing73/RC2014/tree/main/Files/Hardware/RC2014%20-%20Enhanced%20CPU%20Board)
