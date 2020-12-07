@@ -20,10 +20,11 @@
 
 * Hardware - Extensions
 
-  > [YM2149F/AY-3-8190 Sound card](https://github.com/electrified/rc2014-ym2149)
+  > [YM2149F/AY-3-8190 Sound Card](https://github.com/electrified/rc2014-ym2149)
+
+  > [TMS9918A Video Card](https://github.com/jblang/TMS9918A)
 
   > [SPI WIZNET for RC2014](https://github.com/markt4311/MT011)
-
 
 * [Software](https://github.com/sgersing73/RC2014/wiki/Software)
 
