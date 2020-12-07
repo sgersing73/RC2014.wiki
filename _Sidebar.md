@@ -2,7 +2,7 @@
 
 * [Hardware - Base-System](https://github.com/sgersing73/RC2014/wiki/Hardware)
 
-  > [Modular Backplane](https://github.com/sgersing73/RC2014/wiki/SC112-is-a-modular-backplane-section-designed-for-RC2014)
+  > [Modular Backplane by Stephen C Cousins](https://github.com/sgersing73/RC2014/wiki/SC112-is-a-modular-backplane-section-designed-for-RC2014)
 
   > [Enhanced Z80 CPU Board](https://github.com/sgersing73/RC2014/wiki/Enhanced-Z80-CPU-Board-for-RC2014)
 
