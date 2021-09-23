@@ -4,7 +4,9 @@
 
 > [Schematics](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-schem.jpg)
 
-> [Picture](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
+> [Pictures]
+
+> > [Complete board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
 
 > > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/dec4e7f6a633bab4f89b39a0f3c1a246.png) 
 
