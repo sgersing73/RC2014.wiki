@@ -8,7 +8,9 @@
 
 > PCBs
 
-> > [Board Ordering](https://oshpark.com/shared_projects/v2krCBXC)
+> > [Ordering pcb boards]
+
+> > > [https://oshpark.com/](https://oshpark.com/shared_projects/v2krCBXC)
 
 > > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/dec4e7f6a633bab4f89b39a0f3c1a246.png) 
 
