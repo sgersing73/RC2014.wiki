@@ -18,4 +18,4 @@
 
 > [Download Gerber Files](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/sgersing73/RC2014/tree/main/Files/Hardware/RC2014%20-%20Enhanced%20CPU%20Board)
 
-> [Jumper settings]
+> [Jumper settings](https://github.com/sgersing73/RC2014/blob/main/Files/Hardware/RC2014%20-%20Enhanced%20CPU%20Board/Jumper.txt)
