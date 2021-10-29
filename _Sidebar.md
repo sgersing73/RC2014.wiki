@@ -18,6 +18,8 @@
 
   > [512Kb Flash/Ram Board](https://github.com/sgersing73/RC2014/wiki/512Kb-Flash-Ram-Board)
 
+  > [Floppy Controller Board](https://github.com/sgersing73/RC2014/wiki/Floppy-Controller)
+
 * Hardware - Extensions
 
   > [YM2149F/AY-3-8190 Sound Card](https://github.com/electrified/rc2014-ym2149)
