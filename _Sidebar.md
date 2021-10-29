@@ -19,6 +19,8 @@
   > [512Kb Flash/Ram Board](https://github.com/sgersing73/RC2014/wiki/512Kb-Flash-Ram-Board)
 
   > [Floppy Controller Board (WD37C65)](https://github.com/sgersing73/RC2014/wiki/Floppy-Controller)
+  
+  > [I2C Supervisor Borad](https://github.com/sgersing73/RC2014/wiki/I2C-Supervisor-Board)
 
 * Hardware - Extensions
 
