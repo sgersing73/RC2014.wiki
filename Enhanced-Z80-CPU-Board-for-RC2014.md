@@ -1,4 +1,4 @@
-![Enhanced Z80 CPU Board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
+<img src="http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg" width="300">
 
 > [Description](https://www.smbaker.com/z80-retrocomputing-17-enhanced-z80-cpu-board-for-rc2014)
 
@@ -6,7 +6,7 @@
 
 > [Pictures]
 
-> > [Complete board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
+> > [Complete board (hires)](http://www.smbaker.com/wordpress/wp-content/uploads/2017/04/rc2014-enhcpu-3leds.jpg)
 
 > > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/dec4e7f6a633bab4f89b39a0f3c1a246.png) 
 
