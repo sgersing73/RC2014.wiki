@@ -1,4 +1,4 @@
-# Floppy Controller Board
+# Floppy Controller Board (WD37C65)
 
 > [Description](https://www.smbaker.com/z80-retrocomputing-part-14-rc2014-floppy-controller-boards)
 
