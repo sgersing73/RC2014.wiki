@@ -54,6 +54,4 @@
 
   > [EPROM EMULATOR](https://mygeekyhobby.com/2020/07/05/eprom-emulator/)
 
-* [Datasheets](https://www.alldatasheet.com/)
-
-  > [WD37C65A](https://www.alldatasheet.com/datasheet-pdf/pdf/128747/NEC/WD37C65A.html)
+* [Datasheets](https://github.com/sgersing73/RC2014/wiki/Datasheets)
