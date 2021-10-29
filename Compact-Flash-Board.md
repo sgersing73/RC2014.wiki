@@ -1,4 +1,4 @@
-<img src="http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-cf-card.jpg" width="400">
+<img src="http://www.smbaker.com/wordpress/wp-content/uploads/2016/09/rc2014-cf-card.jpg" width="300">
 
 > [Description](http://www.smbaker.com/z80-retrocomputing-10-rc2014-compactflash-board)
 
