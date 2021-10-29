@@ -13,3 +13,5 @@
 > > [PCB Top](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/48fd51cebdfda65cf78a3de7c69af810.png) 
 
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/46887c677499edf84eb87d050d857deb.png) 
+
+> > [BOM - Reichelt Elektronik](https://www.reichelt.de/my/1888814)
