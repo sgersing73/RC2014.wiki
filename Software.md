@@ -12,3 +12,5 @@
 
 [CPNET-Z80 is a port/implementation of DRI CP/NET](https://github.com/durgadas311/cpnet-z80)
 
+[Gary's C utilities for CP/M I2C utilities](https://github.com/turbo-gecko/Old-Skool/tree/main/C)
+
