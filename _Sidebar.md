@@ -34,6 +34,8 @@
 
   > [CP/M 2.2 Installation](https://github.com/sgersing73/RC2014/wiki/CP-M-2.2-Installation)
 
+  > [Gary's C i2c utilities for CP/M](https://github.com/turbo-gecko/Old-Skool/tree/main/C)
+
   > [cpmtools - Tools to access CP/M file systems](https://github.com/sgersing73/RC2014/wiki/cpmtools---Tools-to-access-CP-M-file-systems)
 
   > [Z88DK - Small C derived cross compiler](https://github.com/sgersing73/RC2014/wiki/Z88DK---Small-C-derived-cross-compiler)
@@ -51,3 +53,7 @@
   > [uTerm2-S: a multi-emulation color RS232 terminal](https://hackaday.io/project/181583-uterm2-s-a-multi-emulation-color-rs232-terminal)
 
   > [EPROM EMULATOR](https://mygeekyhobby.com/2020/07/05/eprom-emulator/)
+
+* [Datasheets](https://www.alldatasheet.com/)
+
+  > [WD37C65A](https://www.alldatasheet.com/datasheet-pdf/pdf/128747/NEC/WD37C65A.html)
