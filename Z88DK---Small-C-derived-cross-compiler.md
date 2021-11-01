@@ -4,3 +4,6 @@ Z88DK is a Small-C-derived cross compiler for a long list of Z80 based computers
 
 **For installing and usage on a Linux please visit the [description](https://github.com/RC2014Z80/RC2014/wiki/Using-Z88DK) from Phillip Stevens**
 
+Another way to install z88dk 
+
+Enable snaps on Raspberry Pi/Orange Pi and [install z88dk](https://snapcraft.io/install/z88dk/raspbian)
