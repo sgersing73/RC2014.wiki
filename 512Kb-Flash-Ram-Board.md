@@ -14,4 +14,10 @@
 
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/11006ac7064ca6934bd4fde51076292e.png) 
 
+> Bill of materials
+
 > > [BOM - Reichelt Elektronik](https://www.reichelt.de/my/1784551)
+
+> > [BOM]
+
+> Jumper Settings
