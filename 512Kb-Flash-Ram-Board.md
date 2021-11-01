@@ -1,4 +1,4 @@
-![512Kb Flash Ram Board](http://www.smbaker.com/wordpress/wp-content/uploads/2017/01/rc2014-flashrom-board.jpg)
+<img src="http://www.smbaker.com/wordpress/wp-content/uploads/2017/01/rc2014-flashrom-board.jpg" width="300">
 
 > [Description](https://www.smbaker.com/z80-retrocomputing-50-cpm-on-rc2014-revisting-using-romwbw)
 
