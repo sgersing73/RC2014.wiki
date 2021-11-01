@@ -20,4 +20,4 @@
 
 > > [BOM](https://github.com/sgersing73/RC2014/blob/main/Files/Hardware/RC2014%20-%20512k%20Flash%20and%20512k%20Static%20Ram/reichelt-20211101%20(2).csv)
 
-> Jumper Settings
+> [Jumper Settings](https://github.com/sgersing73/RC2014/blob/main/Files/Hardware/RC2014%20-%20512k%20Flash%20and%20512k%20Static%20Ram/Jumper.txt)
