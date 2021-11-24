@@ -15,3 +15,7 @@
 > > [PCB Bottom](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/bf7b9068c403d4aea62374bb7565e8c9.png) 
 
 > > [BOM - Reichelt Elektronik](https://www.reichelt.de/my/1888771)
+
+> Software
+
+> > [Supervisor](https://github.com/sgersing73/RC2014/tree/main/Files/Software/Supervisor)
