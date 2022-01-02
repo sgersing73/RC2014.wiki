@@ -30,6 +30,8 @@
 
   > [SPI WIZNET for RC2014](https://github.com/markt4311/MT011)
 
+  > [PPIDE Card](https://github.com/mattybigback/RC2014/tree/master/Boards/PPIDE)
+
 * [Software](https://github.com/sgersing73/RC2014/wiki/Software)
 
   > [CP/M 2.2 Installation](https://github.com/sgersing73/RC2014/wiki/CP-M-2.2-Installation)
