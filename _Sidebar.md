@@ -50,7 +50,7 @@
 * [Operating Systems](https://github.com/sgersing73/RC2014/wiki/OS-Systems)
 * [Tutorial by Dr. Scott M. Baker](https://github.com/sgersing73/RC2014/wiki/Tutorial-from-Dr.-Scott-M.-Baker)
 
-* [Expansions]
+* [Enhancement]
 
   > [uTerm2-S: a multi-emulation color RS232 terminal](https://hackaday.io/project/181583-uterm2-s-a-multi-emulation-color-rs232-terminal)
 
