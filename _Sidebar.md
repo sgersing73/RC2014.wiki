@@ -34,6 +34,8 @@
 
 * [Software](https://github.com/sgersing73/RC2014/wiki/Software)
 
+  > [NASCOM_BASIC_4.7](https://github.com/feilipu/NASCOM_BASIC_4.7/releases/tag/2.0)
+
   > [HI-TECH-Z80-C](https://github.com/agn453/HI-TECH-Z80-C)
 
   > [CP/M 2.2 Installation](https://github.com/sgersing73/RC2014/wiki/CP-M-2.2-Installation)
