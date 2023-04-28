@@ -34,6 +34,8 @@
 
 * [Software](https://github.com/sgersing73/RC2014/wiki/Software)
 
+  > [HI-TECH-Z80-C](https://github.com/agn453/HI-TECH-Z80-C)
+
   > [CP/M 2.2 Installation](https://github.com/sgersing73/RC2014/wiki/CP-M-2.2-Installation)
 
   > [Gary's C i2c utilities for CP/M](https://github.com/turbo-gecko/Old-Skool/tree/main/C)
